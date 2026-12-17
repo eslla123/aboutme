@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | [Your Name]</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- The header has the page name and links to sections below. -->
+  <header>
+    <a class="logo" href="#top">Tuuro Mwin-Song<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#favorites">Favorites</a>
+      <a href="#more">More about me</a>
+    </nav>
+   <span class="header-decoration" aria-hidden="true">🍜</span>
+  </header>
+
+  <main id="top">
+    <section class="intro" id="about">
+      <div>
+        <p class="small-heading">A LITTLE ABOUT ME</p>
+        <h1>Hi, I’m <span>Ursula Tuuro Mwin-Song Kudebong.</span>!</h1>
+        <p>I enjoy eating indomie, If you ask my favorite food it'll probably be indomie, and I’m happiest when i'min my bed watching movies.</p>
+        <details class="fun-fact">
+  <summary>Fun fact</summary>
+  <p>The word “robot” comes from a Czech word meaning “forced work.”</p>
+        </detail>
+      </div>
+
+      <div class="picture-box" aria-label="A colorful profile picture placeholder">
+        <span>UKTMS</span>
+      </div>
+    </section>
+    <section class="section" id="favorites">
+      <p class="small-heading">THINGS I ENJOY</p>
+      <div class="cards">
+  <article class="card pink">
+    <img class="favorite-picture" src="images/gs.jpg" alt="musicals">
+    <h3>Musicals</h3>
+    <p>I love love musicals. I love The Greatest Showman.</p>
+  </article>
+
+  <article class="card yellow">
+    <img class="favorite-picture" src="images/sleeping.jpg" alt="A cozy bed">
+    <h3>Sleeping</h3>
+    <p>I love sleeping and relaxing.</p>
+  </article>
+
+  <article class="card blue">
+    <img class="favorite-picture" src="images/cartoons.jpg" alt="A cartoon">
+    <h3>Watching cartoons</h3>
+    <p>I enjoy watching SpongeBob and The Amazing World of Gumball.</p>
+  </article>
+</div>
+    </section>
+    
+    <section class="more" id="more">
+      <p class="small-heading">A FEW MORE DETAILS</p>
+      <h2>Something people might not know about me</h2>
+      <p>I like sleeping,eating indomie,sleeping again,sometimes reading,and being a couch potato, oh and watching movies sometimes. </p>
+    </section>
+
+    <section class="contact">
+  <h2>Thanks for visiting!</h2>
+  <p>Want to say hello? Leave me a message!</p>
+
+  <form class="contact-form" action="#" method="post">
+    <label for="visitor-name">Your name</label>
+    <input id="visitor-name" name="name" type="text" placeholder="Type your name">
+
+    <label for="visitor-message">Your message</label>
+    <textarea id="visitor-message" name="message" rows="4" placeholder="Write a message"></textarea>
+
+    <button class="button" type="submit">Send</button>
+  </form>
+</section>
+  </main>
+
+  <footer>
+    <p>Made by Ursula Kudebong<span id="year"></span></p>
+  </footer>
+</body>
+</html>
